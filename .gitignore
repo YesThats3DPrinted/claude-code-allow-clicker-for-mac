@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+
+# runtime artifacts created when the app runs (never commit these — they can
+# contain your machine's paths and captured notification contents)
+clicker.log
+calibration-dump.txt
+duration.txt

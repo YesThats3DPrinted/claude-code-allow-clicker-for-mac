@@ -1,0 +1,13 @@
+# ClaudeAllowClicker timing settings.
+# Edit a value, save, and it takes effect the NEXT time the watcher starts.
+# No rebuild and no re-granting permission needed — these are read at runtime.
+
+# How often the watcher re-scans for notifications, in seconds.
+# Lower = approves sooner but uses more CPU. Fractions are allowed (e.g. 0.5).
+# Note: each scan itself takes ~1-2s, so values below ~1 give little extra speed.
+poll_interval_seconds = 1
+
+# How long the watcher runs when started WITHOUT a specific time
+# (i.e. `claude-allow-clicker.sh run-for` with no number).
+# Units: s = seconds, m = minutes, h = hours. Examples: 30m, 90s, 5h.
+default_timeout = 30m
