@@ -1,4 +1,4 @@
-# Claude Code Allow Clicker
+# Claude Code Allow Clicker for Mac
 
 Automatically clicks **"Allow once"** on the macOS notification banners that Claude
 (Claude Code) shows when it asks for permission — so a long routine doesn't stall waiting
@@ -26,8 +26,8 @@ never brings a window into focus.
 ## Install
 
 ```bash
-git clone https://github.com/YesThats3DPrinted/claude-code-allow-clicker.git
-cd claude-code-allow-clicker
+git clone https://github.com/YesThats3DPrinted/claude-code-allow-clicker-for-mac.git
+cd claude-code-allow-clicker-for-mac
 ```
 
 A prebuilt `ClaudeAllowClicker.app` is included. If macOS distrusts the bundled one, or
@@ -73,7 +73,7 @@ Because it has to be running *when* a prompt appears, start it **first** and sto
 **last** in your routine or script:
 
 ```bash
-CLICKER="/path/to/claude-code-allow-clicker/claude-allow-clicker.sh"
+CLICKER="/path/to/claude-code-allow-clicker-for-mac/claude-allow-clicker.sh"
 
 "$CLICKER" run-for 1h &    # very first step; & lets the routine continue, 1h is a crash backstop
 
